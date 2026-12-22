@@ -4,6 +4,9 @@ Control a simulated 3R robot arm with your webcam and hand gestures. Make a fist
 
 Built with MuJoCo (physics), OpenCV (webcam) and MediaPipe Hands (hand tracking).
 
+<img width="1920" height="1200" alt="Screenshot 2026-12-22 112856" src="https://github.com/user-attachments/assets/be066b91-e7a0-413b-b34c-deeac7b8a1d4" />
+
+
 ## Demo flow
 
 1. Start the app, allow camera access.
