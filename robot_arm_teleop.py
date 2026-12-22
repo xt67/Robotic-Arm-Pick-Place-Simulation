@@ -1,4 +1,3 @@
-#dev/creator-tubakhxn
 import sys, os, time, math, json, threading, queue
 import numpy as np
 import mujoco
