@@ -61,11 +61,3 @@ MediaPipe 0.10.21 needs Python 3.9 to 3.12.
 ## Tuning
 
 Edit config.json. Useful values: gesture_hold (how long to hold fist / palm), auto_hover (travel height), max_speed_xy and max_speed_z (arm speed), camera_index.
-
-## Creator
-
-dev/creator-tubakhxn
-
-- GitHub: https://github.com/tubakhxn
-- Portfolio: https://tubakhan.vercel.app
-- Email: tubakhan.work@gmail.com
